@@ -158,7 +158,7 @@ Users can perform focused analysis by selecting relevant categories and filterin
 
 ### 📸 Dashboard Preview
 
-GitHub : https://github.com/snehasahu01/Healthcare-Analytics-Dashboard.git
+GitHub : https://github.com/snehasahu01/Healthcare-Analytics-Dashboard/blob/main/PowerBI/dashboard_preview.png
 `![Healthcare Analytics Dashboard](PowerBI/dashboard_preview.png)`
 
 ### 📁 Project Files
